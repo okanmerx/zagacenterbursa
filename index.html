@@ -1,0 +1,435 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZAGA Center Bursa | Zygomatic Implant Experts Turkey</title>
+    
+    <!-- Fonts: Inter for a clean, professional medical look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        zaga: {
+                            navy: '#0a2540',    // Deep trusted blue
+                            blue: '#005f7f',    // Secondary blue
+                            teal: '#00b4d8',    // Bright accent
+                            light: '#f8fafc',   // Clinical background
+                            gold: '#c5a059',    // Prestige accent
+                            gray: '#f0f4f8',    // Light gray background
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Custom Hero Background for Bursa */
+        .hero-bursa {
+            background: linear-gradient(rgba(10, 37, 64, 0.75), rgba(10, 37, 64, 0.6)), url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .text-shadow {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+        .clip-slant {
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-700 bg-white">
+
+    <!-- TOP BAR -->
+    <div class="bg-zaga-navy text-white text-xs py-2 px-6 hidden md:flex justify-between items-center">
+        <div class="flex space-x-6">
+            <span>ZAGA Center Bursa - Official Certified Center</span>
+            <a href="tel:+905550000000" class="hover:text-zaga-teal transition flex items-center gap-1">
+                <i data-lucide="phone" class="w-3 h-3"></i> +90 224 000 0000
+            </a>
+        </div>
+        <div class="flex space-x-4">
+            <a href="#" class="hover:text-zaga-teal">Patient Portal</a>
+            <span>|</span>
+            <a href="#" class="hover:text-zaga-teal">TR / EN</a>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <!-- Logo Area -->
+                <div class="flex items-center">
+                    <a href="#" class="flex items-center gap-2">
+                        <div class="w-10 h-10 bg-zaga-blue rounded-full flex items-center justify-center text-white font-bold text-xl shadow-lg">Z</div>
+                        <div class="flex flex-col">
+                            <span class="text-xl font-bold text-zaga-navy leading-none tracking-tight">ZAGA Center</span>
+                            <span class="text-xs uppercase tracking-widest text-zaga-teal font-semibold">Bursa</span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-sm font-medium text-gray-700 hover:text-zaga-blue transition">About Us</a>
+                    <a href="#expert" class="text-sm font-medium text-gray-700 hover:text-zaga-blue transition">Our Expert</a>
+                    <a href="#treatments" class="text-sm font-medium text-gray-700 hover:text-zaga-blue transition">Treatments</a>
+                    <a href="#testimonials" class="text-sm font-medium text-gray-700 hover:text-zaga-blue transition">Success Stories</a>
+                    <a href="#contact" class="bg-zaga-teal text-white px-6 py-2.5 rounded-full text-sm font-medium hover:bg-zaga-blue transition shadow-lg shadow-zaga-teal/30 transform hover:-translate-y-0.5">
+                        Book Consultation
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center md:hidden">
+                    <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="text-gray-500 hover:text-zaga-navy focus:outline-none">
+                        <i data-lucide="menu" class="w-8 h-8"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-xl">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#about" class="block px-3 py-3 text-base font-medium text-gray-700 hover:bg-zaga-light rounded-md">About Us</a>
+                <a href="#expert" class="block px-3 py-3 text-base font-medium text-gray-700 hover:bg-zaga-light rounded-md">Our Expert</a>
+                <a href="#treatments" class="block px-3 py-3 text-base font-medium text-gray-700 hover:bg-zaga-light rounded-md">Treatments</a>
+                <a href="#contact" class="block w-full text-center mt-4 px-5 py-3 bg-zaga-teal text-white rounded-md font-medium">Book Consultation</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative hero-bursa h-[650px] flex items-center justify-center text-center text-white px-4 clip-slant">
+        <div class="max-w-5xl mx-auto relative z-10 mt-10">
+            <div class="flex justify-center mb-6">
+                <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-6 py-2 flex items-center gap-2">
+                    <i data-lucide="award" class="w-4 h-4 text-zaga-gold"></i>
+                    <span class="text-sm font-medium tracking-wide uppercase">Official Certified ZAGA Center</span>
+                </div>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight text-shadow tracking-tight">
+                Restoring Smiles in <br/> <span class="text-zaga-teal">Bursa, Turkey</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-100 mb-10 max-w-2xl mx-auto leading-relaxed">
+                Specialized in treating severe bone loss with the ZAGA Concept. Fixed teeth in 24 hours with maximum safety and comfort.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contact" class="bg-zaga-teal text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-zaga-navy transition duration-300 shadow-xl flex items-center justify-center gap-2">
+                    Request Appointment <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                </a>
+                <a href="#treatments" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white/10 transition duration-300 flex items-center justify-center gap-2">
+                    View Treatments
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT / STATS SECTION -->
+    <section id="about" class="py-20 -mt-16 relative z-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12 grid grid-cols-1 md:grid-cols-3 gap-8 divide-y md:divide-y-0 md:divide-x divide-gray-100">
+                <div class="text-center p-4">
+                    <div class="w-12 h-12 bg-zaga-light text-zaga-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-zaga-navy mb-2">100%</h3>
+                    <p class="text-gray-500 font-medium">ZAGA Philosophy <br>Adherence</p>
+                </div>
+                <div class="text-center p-4">
+                    <div class="w-12 h-12 bg-zaga-light text-zaga-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="clock" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-zaga-navy mb-2">24h</h3>
+                    <p class="text-gray-500 font-medium">Fixed Teeth <br>Immediate Loading</p>
+                </div>
+                <div class="text-center p-4">
+                    <div class="w-12 h-12 bg-zaga-light text-zaga-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="users" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-zaga-navy mb-2">15+</h3>
+                    <p class="text-gray-500 font-medium">Years of <br>Specialized Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MEET THE EXPERT -->
+    <section id="expert" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
+                <div class="w-full md:w-1/2 relative">
+                    <div class="absolute inset-0 bg-zaga-teal/10 rounded-3xl transform translate-x-4 translate-y-4"></div>
+                    <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Dr. ZAGA Bursa Head Surgeon" class="relative rounded-3xl shadow-2xl w-full object-cover h-[500px]">
+                </div>
+                <div class="w-full md:w-1/2">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zaga-light text-zaga-blue text-sm font-semibold mb-6">
+                        <span class="w-2 h-2 rounded-full bg-zaga-teal"></span> Head Surgeon
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-zaga-navy mb-6">Meet the Expert at ZAGA Center Bursa</h2>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        Leading the ZAGA Center Bursa is a highly skilled specialist dedicated to the rehabilitation of patients with severe maxillary atrophy. 
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        "Our goal is not just to replace teeth, but to restore quality of life. Using the ZAGA Concept, we adapt the treatment to the patient's anatomy, ensuring a long-lasting, comfortable, and aesthetic result."
+                    </p>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-gray-700">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-zaga-teal"></i>
+                            <span>Certified ZAGA Center Director</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-700">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-zaga-teal"></i>
+                            <span>Specialist in Zygomatic & Pterygoid Implants</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-700">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-zaga-teal"></i>
+                            <span>International Speaker & Educator</span>
+                        </li>
+                    </ul>
+
+                    <a href="#contact" class="text-zaga-blue font-semibold hover:text-zaga-teal flex items-center gap-2 transition">
+                        Read Full Biography <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TREATMENTS SECTION -->
+    <section id="treatments" class="py-20 bg-zaga-gray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-zaga-navy mb-4">Advanced Solutions for Complex Cases</h2>
+                <p class="text-gray-600 text-lg">We provide specialized treatments for patients who have been told they have "no bone" for traditional dental implants.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-zaga-teal">
+                    <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-zaga-blue mb-6">
+                        <i data-lucide="cross" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-zaga-navy mb-3">Zygomatic Implants</h3>
+                    <p class="text-gray-600 mb-6">The ultimate solution for severe bone loss. Implants anchor in the cheekbone, eliminating the need for bone grafting.</p>
+                    <a href="#" class="text-zaga-teal font-medium hover:text-zaga-blue text-sm flex items-center gap-1">Learn More <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-zaga-navy">
+                    <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-zaga-blue mb-6">
+                        <i data-lucide="smile" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-zaga-navy mb-3">Teeth in 24 Hours</h3>
+                    <p class="text-gray-600 mb-6">Walk out with a fixed, full set of teeth the same day as your surgery. Immediate function and aesthetics.</p>
+                    <a href="#" class="text-zaga-teal font-medium hover:text-zaga-blue text-sm flex items-center gap-1">Learn More <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-zaga-gold">
+                    <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-zaga-blue mb-6">
+                        <i data-lucide="clipboard-check" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-zaga-navy mb-3">Second Opinions</h3>
+                    <p class="text-gray-600 mb-6">Have you had failed implants or been denied treatment elsewhere? We specialize in complex rescues.</p>
+                    <a href="#" class="text-zaga-teal font-medium hover:text-zaga-blue text-sm flex items-center gap-1">Learn More <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS/PHILOSOPHY -->
+    <section id="testimonials" class="py-20 bg-zaga-navy text-white relative overflow-hidden">
+        <!-- Decoration -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-zaga-teal opacity-10 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6">Why Choose ZAGA Center Bursa?</h2>
+                    <p class="text-gray-300 text-lg mb-8 leading-relaxed">
+                        We don't just treat teeth; we treat people. As an official ZAGA Center, we adhere to strict protocols that prioritize:
+                    </p>
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="font-bold text-zaga-teal">1</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Patient-Specific Anatomy</h4>
+                                <p class="text-gray-400 text-sm">We adapt the implant to your bone structure, not the other way around.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="font-bold text-zaga-teal">2</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Long-Term Success</h4>
+                                <p class="text-gray-400 text-sm">Our techniques are designed to prevent complications and ensure longevity.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white/5 backdrop-blur-sm p-8 rounded-2xl border border-white/10 relative">
+                    <i data-lucide="quote" class="w-10 h-10 text-zaga-teal mb-4"></i>
+                    <p class="text-xl italic text-gray-200 mb-6">
+                        "After being told by three other dentists that I couldn't have implants, ZAGA Center Bursa changed my life. I woke up with a beautiful smile and could eat an apple the next day. Truly a miracle."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://randomuser.me/api/portraits/women/66.jpg" alt="Patient" class="w-12 h-12 rounded-full border-2 border-zaga-teal">
+                        <div>
+                            <p class="font-bold">Ayşe D.</p>
+                            <p class="text-xs text-gray-400">Full Mouth Rehabilitation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT & MAP SECTION -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 bg-white rounded-3xl shadow-2xl overflow-hidden border border-gray-100">
+                
+                <!-- Contact Form -->
+                <div class="p-8 md:p-12">
+                    <h2 class="text-3xl font-bold text-zaga-navy mb-2">Request Your Consultation</h2>
+                    <p class="text-gray-500 mb-8">Fill out the form below and our team in Bursa will contact you within 24 hours.</p>
+                    
+                    <form class="space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">First Name</label>
+                                <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-zaga-teal focus:border-transparent outline-none transition bg-gray-50" placeholder="John">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Last Name</label>
+                                <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-zaga-teal focus:border-transparent outline-none transition bg-gray-50" placeholder="Doe">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+                            <input type="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-zaga-teal focus:border-transparent outline-none transition bg-gray-50" placeholder="john@example.com">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Phone Number</label>
+                            <input type="tel" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-zaga-teal focus:border-transparent outline-none transition bg-gray-50" placeholder="+90 ...">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">How can we help?</label>
+                            <textarea rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-zaga-teal focus:border-transparent outline-none transition bg-gray-50" placeholder="I am interested in..."></textarea>
+                        </div>
+                        
+                        <button type="button" class="w-full bg-zaga-navy text-white font-bold py-4 rounded-lg hover:bg-zaga-blue transition duration-300 flex items-center justify-center gap-2">
+                            Send Request <i data-lucide="send" class="w-4 h-4"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Info & Map -->
+                <div class="bg-zaga-navy text-white p-8 md:p-12 flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+                    
+                    <div class="relative z-10">
+                        <h3 class="text-2xl font-bold mb-8">Contact Information</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4">
+                                <div class="bg-white/10 p-3 rounded-lg">
+                                    <i data-lucide="map-pin" class="w-6 h-6 text-zaga-teal"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-lg">ZAGA Center Bursa</p>
+                                    <p class="text-gray-300">Nilüfer District, Odunluk Mh.<br>Bursa, Turkey 16110</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start gap-4">
+                                <div class="bg-white/10 p-3 rounded-lg">
+                                    <i data-lucide="phone" class="w-6 h-6 text-zaga-teal"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-lg">Call Us</p>
+                                    <p class="text-gray-300">+90 224 000 0000</p>
+                                    <p class="text-xs text-gray-400 mt-1">Mon-Fri: 9:00 - 18:00</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start gap-4">
+                                <div class="bg-white/10 p-3 rounded-lg">
+                                    <i data-lucide="mail" class="w-6 h-6 text-zaga-teal"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-lg">Email Us</p>
+                                    <p class="text-gray-300">info@zagacenterbursa.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Placeholder Map Image -->
+                    <div class="mt-8 h-48 w-full bg-gray-700 rounded-xl overflow-hidden relative z-10 border border-white/20">
+                         <!-- In a real scenario, this would be an iframe embed -->
+                         <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover opacity-60 hover:opacity-80 transition" alt="Map Location Bursa">
+                         <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                             <div class="bg-white text-zaga-navy px-4 py-2 rounded shadow-lg font-bold text-sm">View on Google Maps</div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center gap-2">
+                     <div class="w-8 h-8 bg-zaga-blue rounded-full flex items-center justify-center text-white font-bold text-sm">Z</div>
+                     <span class="font-bold text-xl tracking-tight">ZAGA Center Bursa</span>
+                </div>
+                <div class="text-sm text-gray-400">
+                    &copy; 2024 ZAGA Centers. All Rights Reserved.
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>		
